@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Shikhar Sehgal Chat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>👨‍⚕️ Dr. Shikhar Sehgal Chat</h1>
+            <p>Interact with Dr. Shikhar Sehgal in real-time</p>
+        </header>
+
+        <div class="main-content">
+            <div class="video-section">
+                <div class="video-container">
+                    <!-- D-ID Agent will be embedded here -->
+                    <div id="agent-container" style="width: 100%; height: 100%; min-height: 400px; background: #000; border-radius: 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                        <div style="text-align: center;">
+                            <div class="loading" style="margin: 0 auto 20px;"></div>
+                            <p>Loading your D-ID agent...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <div class="agent-info-card">
+                    <h3>👨‍⚕️ Dr. Shikhar Sehgal</h3>
+                    <p><strong>Agent ID:</strong> v2_agt_LWUbnHEw</p>
+                    <p><strong>Status:</strong> <span id="agentStatus">Loading...</span></p>
+                    <p>Dr. Shikhar Sehgal is embedded above and ready to interact with you!</p>
+                </div>
+
+                <div class="features-section">
+                    <h3>✨ Consultation Features</h3>
+                    <ul class="features-list">
+                        <li>🎥 Real-time video consultation</li>
+                        <li>💬 Natural medical conversation</li>
+                        <li>🎤 Voice interaction with Dr. Sehgal</li>
+                        <li>📱 Mobile responsive platform</li>
+                        <li>🔄 Seamless reconnection</li>
+                    </ul>
+                </div>
+
+                <div class="instructions-section">
+                    <h3>🚀 How to Consult</h3>
+                    <ol class="instructions-list">
+                        <li>Wait for Dr. Shikhar Sehgal to load above</li>
+                        <li>Click on Dr. Sehgal to start your consultation</li>
+                        <li>Type your medical questions or use voice input</li>
+                        <li>Enjoy your personalized medical consultation!</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-info">
+            <h3>🔧 Dr. Sehgal's Platform Details</h3>
+            <div class="tech-details">
+                <p><strong>Agent ID:</strong> v2_agt_LWUbnHEw</p>
+                <p><strong>Client Key:</strong> Z29vZ2xlLW9hdXRoMnwxMDM3OTY2MjgyMDE3ODE5ODkyMTM6dUVTTG9haFlJTGk4ZnNySm5LNHNV</p>
+                <p><strong>Mode:</strong> Full (with video and chat)</p>
+                <p><strong>Monitoring:</strong> Enabled</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- D-ID Agent Embed Script -->
+    <script type="module"
+            src="https://agent.d-id.com/v2/index.js"
+            data-mode="full"
+            data-client-key="Z29vZ2xlLW9hdXRoMnwxMDM3OTY2MjgyMDE3ODE5ODkyMTM6dUVTTG9haFlJTGk4ZnNySm5LNHNV"
+            data-agent-id="v2_agt_LWUbnHEw"
+            data-name="did-agent"
+            data-monitor="true"
+            data-target-id="agent-container">
+    </script>
+    
+    <script type="module" src="app-simple.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "name": "d-id-agent-webapp",
+  "version": "1.0.0",
+  "description": "A web application to embed D-ID agents using their SDK",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "d-id",
+    "ai",
+    "avatar",
+    "agent",
+    "webapp"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
